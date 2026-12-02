@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#09090B"/>
+  <rect x="24" y="24" width="464" height="464" rx="96" stroke="#27272A" stroke-width="4"/>
+  <circle cx="256" cy="256" r="144" stroke="#1E1E24" stroke-width="26"/>
+  <path d="M256 112 A144 144 0 1 1 131.3 328" stroke="url(#fpGrad)" stroke-width="26" stroke-linecap="round"/>
+  <path d="M256 168 L256 256 L320 294" stroke="#F4F4F5" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="256" cy="256" r="16" fill="#E11D48"/>
+  <defs>
+    <linearGradient id="fpGrad" x1="112" y1="112" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="65%" stop-color="#E11D48"/>
+      <stop offset="100%" stop-color="#F43F5E"/>
+    </linearGradient>
+  </defs>
+</svg>

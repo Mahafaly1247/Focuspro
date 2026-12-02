@@ -1,0 +1,6 @@
+{
+  "name": "FocusPro",
+  "description": "Application gratuite de productivité, contrôle du temps d'écran et blocage des distractions hors ligne.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
